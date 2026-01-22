@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExcelValidation", "ExcelValidation\ExcelValidation.csproj", "{3CA2D6E8-0CE2-45D4-8538-A3D15597A55E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataCleanup", "DataCleanup\DataCleanup.csproj", "{23D2CC44-3F04-4C59-B1CE-0D69E2404A41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3CA2D6E8-0CE2-45D4-8538-A3D15597A55E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CA2D6E8-0CE2-45D4-8538-A3D15597A55E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CA2D6E8-0CE2-45D4-8538-A3D15597A55E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CA2D6E8-0CE2-45D4-8538-A3D15597A55E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23D2CC44-3F04-4C59-B1CE-0D69E2404A41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23D2CC44-3F04-4C59-B1CE-0D69E2404A41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23D2CC44-3F04-4C59-B1CE-0D69E2404A41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23D2CC44-3F04-4C59-B1CE-0D69E2404A41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB2995EA-92D7-45B7-90A4-1E507DB750E1}
+	EndGlobalSection
+EndGlobal
