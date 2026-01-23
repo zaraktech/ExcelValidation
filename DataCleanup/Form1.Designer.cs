@@ -37,7 +37,7 @@
             // 
             // btnBrowse
             // 
-            btnBrowse.Location = new Point(596, 20);
+            btnBrowse.Location = new Point(377, 22);
             btnBrowse.Name = "btnBrowse";
             btnBrowse.Size = new Size(143, 34);
             btnBrowse.TabIndex = 0;
@@ -47,7 +47,7 @@
             // 
             // btnExecute
             // 
-            btnExecute.Location = new Point(39, 71);
+            btnExecute.Location = new Point(754, 25);
             btnExecute.Name = "btnExecute";
             btnExecute.Size = new Size(143, 34);
             btnExecute.TabIndex = 1;
@@ -68,7 +68,7 @@
             // 
             // dtpExpiry
             // 
-            dtpExpiry.Location = new Point(377, 22);
+            dtpExpiry.Location = new Point(526, 25);
             dtpExpiry.Name = "dtpExpiry";
             dtpExpiry.Size = new Size(213, 31);
             dtpExpiry.TabIndex = 3;
@@ -77,13 +77,16 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(907, 88);
             Controls.Add(dtpExpiry);
             Controls.Add(txtFileName);
             Controls.Add(btnExecute);
             Controls.Add(btnBrowse);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             Name = "Form1";
-            Text = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "GTMS Generate Cleanup Data";
             ResumeLayout(false);
             PerformLayout();
         }
